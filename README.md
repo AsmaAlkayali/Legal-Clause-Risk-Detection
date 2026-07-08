@@ -90,7 +90,7 @@ The model incorporates multiple explainability mechanisms:
 ```text
 Legal-Clause-Risk-Detection/
 │
-├── RM_2026_02_FINAllll.ipynb
+├── Legal-Clause-Risk-Detection.ipynb
 └── README.md
 ```
 
