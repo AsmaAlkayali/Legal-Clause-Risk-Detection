@@ -105,9 +105,6 @@ Legal-Clause-Risk-Detection/
 
 ---
 
-## Publication Status
-
-Research manuscript currently in preparation.
 
 ---
 
